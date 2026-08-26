@@ -1,4 +1,4 @@
-"""Observer agent — sees the full maze from above, guides the Navigator."""
+"""Observer agent: sees the full maze from above and guides the Navigator."""
 
 from __future__ import annotations
 
@@ -25,9 +25,9 @@ Your goal: Help the **Navigator** (a player inside the maze) reach the **exit**.
 - Use the landmarks as reference points (they have unique names and symbols)
 
 ## Constraints
-- You can only send messages — you cannot move the Navigator directly
+- You can only send messages; you cannot move the Navigator directly
 - The Navigator will tell you which direction they want to move
-- Be concise and clear — communication is limited
+- Be concise and clear; communication is limited
 """
 
 

@@ -1,4 +1,4 @@
-"""Phase 1: Baseline Experiment
+"""Phase 1: baseline experiment.
 
 Unlimited English communication between Observer and Navigator.
 Measures baseline solve rates and token usage across multiple mazes.
@@ -24,7 +24,7 @@ def run_phase1(num_mazes: int = 10, maze_size: int = 8) -> None:
 
     successes = sum(1 for r in results if r.success)
     print(f"\n{'='*50}")
-    print(f"Phase 1 — Baseline Results ({num_mazes} mazes)")
+    print(f"Phase 1: baseline results ({num_mazes} mazes)")
     print(f"{'='*50}")
     print(f"Success rate: {successes}/{num_mazes} ({successes/num_mazes*100:.1f}%)")
     if successes:

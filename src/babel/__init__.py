@@ -1,1 +1,1 @@
-# Babel — Emergent Language Between AI Agents
+# Babel: emergent language between AI agents

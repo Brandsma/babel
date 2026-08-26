@@ -1,7 +1,7 @@
 [project]
 name = "babel"
 version = "0.1.0"
-description = "Emergent Language Between AI Agents — Maze Experiment"
+description = "Emergent language between AI agents in a maze coordination task"
 requires-python = ">=3.11"
 dependencies = [
     "pydantic>=2.0",

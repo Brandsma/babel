@@ -10,7 +10,7 @@ from rich.console import Console
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Babel — Emergent Language Experiment")
+    parser = argparse.ArgumentParser(description="Babel: emergent language experiment")
     parser.add_argument("--phase", choices=["baseline", "pressure", "emergence"], default="baseline")
     parser.add_argument("--mazes", type=int, default=5, help="Number of mazes to run")
     parser.add_argument("--size", type=int, default=8, help="Maze grid size (N×N)")
@@ -25,7 +25,7 @@ def main() -> None:
         sys.exit(0)
 
     config = get_config()
-    console.print(f"[bold green]Babel[/bold green] — Phase: [cyan]{args.phase}[/cyan]")
+    console.print(f"[bold green]Babel[/bold green] phase: [cyan]{args.phase}[/cyan]")
     console.print(f"Mazes: {args.mazes} | Size: {args.size}×{args.size} | Max turns: {args.max_turns}")
 
     maze_gen = MazeGenerator(size=args.size)
@@ -40,7 +40,7 @@ def main() -> None:
 
     console.print("\n[bold]Results[/bold]")
     for r in results:
-        status = "✅" if r.success else "❌"
+        status = "[green]ok[/green]" if r.success else "[red]fail[/red]"
         console.print(f"  {status} Maze {r.maze_id}: {r.steps} steps, {r.tokens_used} tokens, {r.exchanges} exchanges")
 
 

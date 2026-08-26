@@ -1,8 +1,7 @@
-"""Simulation runner — orchestrates the Observer-Navigator interaction loop.
+"""Simulation runner for the Observer-Navigator turn loop.
 
-This module implements the core turn-based loop for Babel experiments.
 In Phase 1 (baseline), agents use CrewAI with English communication.
-For later phases, constraints are progressively tightened.
+Later phases tighten the message and exchange constraints.
 """
 
 from __future__ import annotations
@@ -45,19 +44,19 @@ class SimulationState:
 
         new_pos = current.position + delta
         if not self.maze.is_walkable(new_pos):
-            return False, f"Cannot move {direction.upper()} — that way is blocked."
+            return False, f"Cannot move {direction.upper()}: that way is blocked."
 
         self.navigator_position = (new_pos.x, new_pos.y)
         if self.maze.is_exit(new_pos):
             self.done = True
             self.success = True
-            return True, f"Moved {direction.upper()} and reached the EXIT! 🎉"
+            return True, f"Moved {direction.upper()} and reached the exit."
 
         return True, f"Moved {direction.upper()} to ({new_pos.x}, {new_pos.y})."
 
 
 class SimulationRunner:
-    """Orchestrates multiple maze simulations for an experiment phase."""
+    """Runs multiple maze simulations for an experiment phase."""
 
     def __init__(
         self,

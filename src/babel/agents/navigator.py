@@ -1,4 +1,4 @@
-"""Navigator agent — inside the maze, can only see local surroundings."""
+"""Navigator agent: inside the maze, sees only its local surroundings."""
 
 from __future__ import annotations
 

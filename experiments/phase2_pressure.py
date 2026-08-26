@@ -1,7 +1,7 @@
-"""Phase 2: Pressure
+"""Phase 2: pressure.
 
 Introduce message length limits and exchange count limits.
-Observe natural compression of English.
+Observe how the agents compress their English.
 """
 
 from babel.config import get_config
@@ -24,7 +24,7 @@ def run_phase2(num_mazes: int = 10, maze_size: int = 8) -> None:
 
     successes = sum(1 for r in results if r.success)
     print(f"\n{'='*50}")
-    print(f"Phase 2 — Pressure Results ({num_mazes} mazes)")
+    print(f"Phase 2: pressure results ({num_mazes} mazes)")
     print(f"  Max exchanges: {config.max_exchanges}")
     print(f"  Max message length: {config.max_message_length} chars")
     print(f"{'='*50}")

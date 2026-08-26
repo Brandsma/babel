@@ -1,26 +1,26 @@
-# Babel — Emergent Language Between AI Agents
+# Babel: emergent language between AI agents
 
-> *"The limits of my language mean the limits of my world."* — Ludwig Wittgenstein
+> "The limits of my language mean the limits of my world." — Ludwig Wittgenstein
 
 ## What is Babel?
 
-Babel is an experimental framework for studying **emergent communication** between AI agents. Two agents — an **Observer** (who sees the full maze from above) and a **Navigator** (who is inside the maze) — must develop or compress language to solve a coordination task: guide the Navigator to the exit.
+Babel is an experimental framework for studying emergent communication between AI agents. Two agents must develop or compress language to solve a coordination task: an Observer, who sees the full maze from above, guides a Navigator, who is inside the maze, to the exit.
 
-Inspired by the philosophical work of David Lewis (*Convention*, 1969), Mordatch & Abbeel (*Emergence of Grounded Compositional Language*, 2018), and Wittgenstein's language games.
+The design draws on David Lewis (*Convention*, 1969), Mordatch & Abbeel (*Emergence of Grounded Compositional Language*, 2018), and Wittgenstein's language games.
 
-## Recommended Framework: CrewAI
+## Recommended framework: CrewAI
 
-**Why CrewAI?**
+Reasons to use CrewAI here:
 
-- **Role-based agents** — Perfect for Observer/Navigator distinction, each with different knowledge and capabilities
-- **Task-driven** — Clear task decomposition (localize → navigate → exit)
-- **Tool integration** — Agents can use maze-environment tools naturally
-- **Structured output** — Easy logging of all inter-agent communication for post-hoc analysis
-- **Lightweight** — No heavy orchestration layer; agents communicate via LLM calls
+- Role-based agents fit the Observer/Navigator split, each with different knowledge and capabilities.
+- The task decomposes cleanly into CrewAI tasks: localize, navigate, exit.
+- Agents can call maze-environment tools.
+- Every inter-agent message can be logged as structured output for post-hoc analysis.
+- There is no heavy orchestration layer; agents communicate via LLM calls.
 
-Alternative considered: **pydantic-ai** (lighter but less multi-agent specific), **LangGraph** (more flexible but heavier for this experiment). CrewAI hits the sweet spot for Phase 1-2 baselines.
+Alternatives considered: pydantic-ai (lighter, but not built for multi-agent work) and LangGraph (more flexible, but heavier than this experiment needs). CrewAI covers the Phase 1-2 baselines with the least setup.
 
-## Project Structure
+## Project structure
 
 ```
 babel/
@@ -63,46 +63,46 @@ babel/
     └── phase3_emergence.py          # Phase 3: Arbitrary tokens
 ```
 
-## Experiment Design
+## Experiment design
 
-### The Maze
+### The maze
 
-- Grid-based (e.g., 8×8 to 12×12)
+- Grid-based, 8×8 to 12×12
 - Walls and obstacles, one exit
-- **Landmarks** placed on specific tiles (e.g., "red tree", "blue mountain", "green lake")
-- Landmarks are visually distinct and known to both agents (their *locations* are public knowledge)
+- Landmarks on specific tiles: "red tree", "blue mountain", "green lake"
+- Landmarks are visually distinct, and both agents know the full set of landmarks
 
-### The Agents
+### The agents
 
-| Agent | Sees | Cannot See |
+| Agent | Sees | Cannot see |
 |-------|------|------------|
-| **Observer** | Full maze layout, exit location, landmark positions | Navigator's position |
-| **Navigator** | Current cell (walls, landmarks), landmark positions in line-of-sight | Maze layout, exit location |
+| Observer | Full maze layout, exit location, landmark positions | Navigator's position |
+| Navigator | Current cell (walls, landmarks), landmark positions in line-of-sight | Maze layout, exit location |
 
-### Communication Protocol
+### Communication protocol
 
-1. **Observer** sends an observation/clue to Navigator
-2. **Navigator** sends a movement direction (N/S/E/W) or a question
-3. Repeat until Navigator reaches the exit or max turns exhausted
+1. The Observer sends an observation or clue to the Navigator
+2. The Navigator replies with a movement direction (N/S/E/W) or a question
+3. Repeat until the Navigator reaches the exit or the turn limit runs out
 
-### Constraints & Metrics
+### Constraints and metrics
 
 | Metric | Purpose |
 |--------|---------|
-| Steps to exit | Primary — how efficiently did they coordinate? |
-| Total tokens used | Secondary — language efficiency |
+| Steps to exit | Primary: how efficiently did the agents coordinate? |
+| Total tokens used | Language efficiency |
 | Exchanges used | Communication efficiency |
 | Success rate | Across N maze configurations |
 
 ### Phases
 
-1. **Phase 1: Baseline** — Unlimited English communication
-2. **Phase 2: Pressure** — Message length + exchange count limits
-3. **Phase 3: Emergence** — Remove English constraint, allow arbitrary tokens
-4. **Phase 4: Competition** — Multiple agent teams, first to exit wins
-5. **Phase 5: Generalization** — Swap in naive agents, test language transfer
+1. Baseline: unlimited English communication
+2. Pressure: message length and exchange count limits
+3. Emergence: remove the English constraint, allow arbitrary tokens
+4. Competition: multiple agent teams, first to exit wins
+5. Generalization: swap in naive agents, test language transfer
 
-## Getting Started
+## Getting started
 
 ```bash
 # Install
@@ -117,22 +117,22 @@ python -m babel.cli --phase baseline --mazes 10
 python -m babel.cli --results
 ```
 
-## Philosophical Foundations
+## Philosophical foundations
 
-- **David Lewis** — *Convention* (1969): signaling games; meaning emerges from coordination problems
-- **Ferdinand de Saussure** — The sign is arbitrary; language is a system of differences
-- **Charles Sanders Peirce** — Icon/index/symbol trichotomy
-- **Ludwig Wittgenstein** — Language games; meaning as use in context
-- **Jürgen Habermas** — Communicative action; rational discourse as pragmatic goal
-- **Judith Butler** — Performativity; language as constitutive action
+- David Lewis, *Convention* (1969): signaling games; meaning emerges from coordination problems
+- Ferdinand de Saussure: the sign is arbitrary; language is a system of differences
+- Charles Sanders Peirce: the icon/index/symbol trichotomy
+- Ludwig Wittgenstein: language games; meaning as use in context
+- Jürgen Habermas: communicative action; rational discourse as pragmatic goal
+- Judith Butler: performativity; language as constitutive action
 
 ## Literature
 
 - Lewis, D. (1969). *Convention: A Philosophical Study.*
 - Mordatch, I. & Abbeel, P. (2018). *Emergence of Grounded Compositional Language in Multi-Agent Populations.*
 - Kottur et al. (2017). *Natural Language Does Not Emerge Naturally in Multi-Agent Dialog.*
-- Lazaridou et al. — Multi-agent referential games
-- Choi et al. — Competitive pressure effects on emergent communication
+- Lazaridou et al., multi-agent referential games
+- Choi et al., competitive pressure effects on emergent communication
 
 ## License
 
