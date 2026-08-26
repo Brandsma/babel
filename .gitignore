@@ -25,3 +25,6 @@ results/
 # Environment files
 .env
 .env.local
+
+# debabble keeps machine-local backups here
+.debabble/backups/

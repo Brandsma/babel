@@ -1,0 +1,15 @@
+# Written by debabble. Commit this file: it is what lets `debabble status`
+# and `debabble remove` work for anyone who clones this repository.
+
+version = 1
+scope = "project"
+style = "compact"
+packs = ["chat-artifacts", "phrases", "punctuation", "vocabulary"]
+targets = ["claude-code"]
+
+[[files]]
+target = "claude-code"
+path = ".claude/rules/debabble.md"
+strategy = "own"
+created = true
+hash = "5e4ebe14f27b538e"
