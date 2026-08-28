@@ -1,0 +1,140 @@
+{
+  "experiment": "xenolab",
+  "timestamp": "2026-08-26T22:17:34.321706",
+  "episodes": 6,
+  "successful": 0,
+  "success_rate": 0.0,
+  "avg_turns": 60.0,
+  "avg_tokens": 5843.666666666667,
+  "language": {
+    "vocabulary_size": 618,
+    "avg_message_length_by_episode": [
+      47.1,
+      39.4,
+      50.0,
+      46.4,
+      60.7,
+      48.6
+    ],
+    "consistency_by_episode": [
+      0.12,
+      0.156,
+      0.096,
+      0.123,
+      0.056,
+      0.082
+    ],
+    "name_reports": [
+      {
+        "object_id": 0,
+        "top_token": "target",
+        "consistency": 0.094,
+        "distinctive": false
+      },
+      {
+        "object_id": 1,
+        "top_token": "target",
+        "consistency": 0.097,
+        "distinctive": false
+      },
+      {
+        "object_id": 3,
+        "top_token": "target",
+        "consistency": 0.066,
+        "distinctive": false
+      },
+      {
+        "object_id": 4,
+        "top_token": "north",
+        "consistency": 0.089,
+        "distinctive": false
+      },
+      {
+        "object_id": 5,
+        "top_token": "east",
+        "consistency": 0.047,
+        "distinctive": true
+      },
+      {
+        "object_id": 6,
+        "top_token": "still",
+        "consistency": 0.051,
+        "distinctive": true
+      },
+      {
+        "object_id": 7,
+        "top_token": "target",
+        "consistency": 0.104,
+        "distinctive": false
+      },
+      {
+        "object_id": 8,
+        "top_token": "north",
+        "consistency": 0.093,
+        "distinctive": false
+      },
+      {
+        "object_id": 9,
+        "top_token": "target",
+        "consistency": 0.058,
+        "distinctive": false
+      }
+    ]
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": false,
+      "turns": 60,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 5658,
+      "exchanges": 120
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "turns": 60,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 4728,
+      "exchanges": 120
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "turns": 60,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 5996,
+      "exchanges": 120
+    },
+    {
+      "episode": 4,
+      "success": false,
+      "turns": 60,
+      "targets_reached": 1,
+      "targets_total": 2,
+      "tokens_used": 5564,
+      "exchanges": 120
+    },
+    {
+      "episode": 5,
+      "success": false,
+      "turns": 60,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 7287,
+      "exchanges": 120
+    },
+    {
+      "episode": 6,
+      "success": false,
+      "turns": 60,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 5829,
+      "exchanges": 120
+    }
+  ]
+}

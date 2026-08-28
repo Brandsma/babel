@@ -27,6 +27,24 @@ class BabelConfig:
     max_message_length: int = 280
     max_exchanges: int = 20
 
+    # Xenolab settings
+    xeno_grid_size: int = 10
+    xeno_num_objects: int = 10
+    xeno_num_targets: int = 3
+    xeno_num_blocked: int = 12
+    xeno_episodes: int = 8
+    xeno_max_turns: int = 60
+    xeno_shape_size: int = 5
+    xeno_min_shape_distance: int = 8
+
+    # Local LLM (Ollama) settings
+    llm_base_url: str = "http://localhost:11434"
+    llm_model: str = "qwen3:30b-a3b-instruct-2507-q4_K_M"
+    llm_num_ctx: int = 16384
+    llm_max_reply_tokens: int = 160
+    llm_briefing_tokens: int = 400
+    llm_temperature: float = 0.7
+
     # Paths
     results_dir: str = str(Path(__file__).parent.parent.parent / "results")
     log_dir: str = str(Path(__file__).parent.parent.parent / "logs")

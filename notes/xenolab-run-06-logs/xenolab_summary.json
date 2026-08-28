@@ -1,0 +1,122 @@
+{
+  "experiment": "xenolab",
+  "timestamp": "2026-08-27T16:35:49.021295",
+  "episodes": 6,
+  "successful": 0,
+  "success_rate": 0.0,
+  "avg_turns": 40.0,
+  "avg_tokens": 4130.666666666667,
+  "language": {
+    "vocabulary_size": 530,
+    "avg_message_length_by_episode": [
+      47.0,
+      34.5,
+      60.5,
+      50.4,
+      54.4,
+      63.1
+    ],
+    "consistency_by_episode": [
+      0.074,
+      0.143,
+      0.066,
+      0.1,
+      0.092,
+      0.066
+    ],
+    "name_reports": [
+      {
+        "object_id": 0,
+        "top_token": "east",
+        "consistency": 0.049,
+        "distinctive": false
+      },
+      {
+        "object_id": 1,
+        "top_token": "distant",
+        "consistency": 0.071,
+        "distinctive": true
+      },
+      {
+        "object_id": 2,
+        "top_token": "south",
+        "consistency": 0.068,
+        "distinctive": true
+      },
+      {
+        "object_id": 3,
+        "top_token": "hum",
+        "consistency": 0.093,
+        "distinctive": true
+      },
+      {
+        "object_id": 4,
+        "top_token": "west",
+        "consistency": 0.064,
+        "distinctive": true
+      },
+      {
+        "object_id": 5,
+        "top_token": "east",
+        "consistency": 0.059,
+        "distinctive": false
+      }
+    ]
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": false,
+      "turns": 40,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 3761,
+      "exchanges": 80
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "turns": 40,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 2756,
+      "exchanges": 80
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "turns": 40,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 4842,
+      "exchanges": 80
+    },
+    {
+      "episode": 4,
+      "success": false,
+      "turns": 40,
+      "targets_reached": 1,
+      "targets_total": 2,
+      "tokens_used": 4029,
+      "exchanges": 80
+    },
+    {
+      "episode": 5,
+      "success": false,
+      "turns": 40,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 4349,
+      "exchanges": 80
+    },
+    {
+      "episode": 6,
+      "success": false,
+      "turns": 40,
+      "targets_reached": 0,
+      "targets_total": 2,
+      "tokens_used": 5047,
+      "exchanges": 80
+    }
+  ]
+}

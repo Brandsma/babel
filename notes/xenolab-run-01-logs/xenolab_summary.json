@@ -1,0 +1,83 @@
+{
+  "experiment": "xenolab",
+  "timestamp": "2026-08-26T15:49:02.119195",
+  "episodes": 3,
+  "successful": 0,
+  "success_rate": 0.0,
+  "avg_turns": 30.0,
+  "avg_tokens": 5284.333333333333,
+  "language": {
+    "vocabulary_size": 821,
+    "avg_message_length_by_episode": [
+      73.8,
+      122.1,
+      68.3
+    ],
+    "consistency_by_episode": [
+      0.098,
+      0.027,
+      0.043
+    ],
+    "name_reports": [
+      {
+        "object_id": 0,
+        "top_token": "west",
+        "consistency": 0.079,
+        "distinctive": true
+      },
+      {
+        "object_id": 1,
+        "top_token": "target",
+        "consistency": 0.044,
+        "distinctive": true
+      },
+      {
+        "object_id": 2,
+        "top_token": "path",
+        "consistency": 0.03,
+        "distinctive": true
+      },
+      {
+        "object_id": 7,
+        "top_token": "am",
+        "consistency": 0.038,
+        "distinctive": true
+      },
+      {
+        "object_id": 9,
+        "top_token": "hum",
+        "consistency": 0.034,
+        "distinctive": true
+      }
+    ]
+  },
+  "results": [
+    {
+      "episode": 1,
+      "success": false,
+      "turns": 30,
+      "targets_reached": 1,
+      "targets_total": 3,
+      "tokens_used": 4428,
+      "exchanges": 60
+    },
+    {
+      "episode": 2,
+      "success": false,
+      "turns": 30,
+      "targets_reached": 0,
+      "targets_total": 3,
+      "tokens_used": 7327,
+      "exchanges": 60
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "turns": 30,
+      "targets_reached": 1,
+      "targets_total": 3,
+      "tokens_used": 4098,
+      "exchanges": 60
+    }
+  ]
+}
